@@ -28,28 +28,6 @@ Below the projects are my skills, experience and contacts.
 - Styles are Tailwind CSS 4. Colours, the type scale, spacing and animations are tokens in `@theme` in `app/globals.css`. Each component keeps its classes in a `styles.ts` beside it and uses `cva` for variants.
 - Each component has its own folder. Shared logic sits in `hooks/`, small pure functions in `lib/`.
 
-## Run it
-
-```bash
-pnpm install
-pnpm dev        # http://localhost:3000
-```
-
-`pnpm lint`, `pnpm typecheck` and `pnpm build` check the code.
-
-## Structure
-
-```
-app/          layout, page, global styles and the Tailwind theme
-components/   ui, layout, sections, projects, tours, demos
-content/      the copy: person, skills, experience, projects
-hooks/        tour playback, visibility, media queries
-lib/          math, routes, motion, class names
-constants/    shared constants
-types/        shared types
-public/       app screenshots and the resume
-```
-
 ## Contact
 
 ladanayandriy@gmail.com · [LinkedIn](https://www.linkedin.com/in/andriy-ladanay-09382b26b/) · [Resume (PDF)](public/Andrii-Ladanai-Resume.pdf)
