@@ -8,6 +8,9 @@ export const person = {
   email: "ladanayandriy@gmail.com",
 } as const;
 
+/** The address the site is served at: links in previews and the canonical URL start here. */
+export const siteUrl = "https://andrii-ladanai.vercel.app";
+
 /** Where else to find me, in the order the contact section lists them. */
 export const links = {
   linkedin: { href: "https://www.linkedin.com/in/andriy-ladanay-09382b26b/", label: "LinkedIn" },

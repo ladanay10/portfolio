@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import { person } from "@/content/person";
+import { person, siteUrl } from "@/content/person";
 import "./globals.css";
 
 const fixel = localFont({
@@ -14,6 +14,8 @@ const fixel = localFont({
 const title = `${person.name}, full-stack developer`;
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
+  alternates: { canonical: "/" },
   title,
   description: `${person.pitch} ${person.availability}.`,
   openGraph: { title, description: person.pitch, type: "website" },
