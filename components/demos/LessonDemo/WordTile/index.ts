@@ -1,1 +1,0 @@
-export { WordTile } from "./WordTile";

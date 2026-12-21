@@ -29,11 +29,10 @@ export type AppProject = ProjectIntro &
 export type PlatformProject = ProjectIntro &
   Tour &
   Work & {
+    /** What the window's badge says about the screens: made-up data, a hidden name. */
+    badge: string;
     stops: readonly ScreenStop[];
   };
-
-/** A project shown beside a preview rebuilt for the page. */
-export type DemoProject = ProjectIntro & Work;
 
 /** A smaller project, told in a sentence. */
 export type SmallProject = Pick<ProjectIntro, "name" | "tech"> & {

@@ -4,6 +4,7 @@ export const visibility = {
   name: "AI search visibility platform",
   label: "Platform screens",
   accent: "#ff6c1a",
+  badge: "Sample data",
   summary: "SaaS that shows companies how often AI assistants recommend them, for which questions, and who comes up instead.",
   did: [
     "Sign-in, sessions and roles on the client and the server",

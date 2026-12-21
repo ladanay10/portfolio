@@ -11,6 +11,8 @@ type Props = {
   ref: Ref<HTMLElement>;
   screenRef: Ref<HTMLDivElement>;
   stops: readonly ScreenStop[];
+  /** What the badge beside the address says about the screens. */
+  badge: string;
   current: number;
   /** The window has moved in on the current screen's important part. */
   close: boolean;
@@ -28,7 +30,7 @@ type Props = {
  * One browser window that shows the current stop's page. It takes the shape of the screen it shows; the screens lie
  * on top of each other and fade in turn.
  */
-export function BrowserWindow({ ref, screenRef, stops, current, close, fit, screenHeight, eager, swipe, onZoom }: Props) {
+export function BrowserWindow({ ref, screenRef, stops, badge, current, close, fit, screenHeight, eager, swipe, onZoom }: Props) {
   const stop = stops[current];
   const form = shape(stop);
 
@@ -37,7 +39,7 @@ export function BrowserWindow({ ref, screenRef, stops, current, close, fit, scre
       <figcaption className={styles.chrome}>
         <span className={styles.lights} aria-hidden="true" />
         <span className={styles.page}>{stop.page}</span>
-        <span className={styles.sample}>Sample data</span>
+        <span className={styles.badge}>{badge}</span>
         {stop.focus && <ZoomButton close={close} onClick={onZoom} />}
       </figcaption>
       <div ref={screenRef} className={styles.screen} {...swipe}>

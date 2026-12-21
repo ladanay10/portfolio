@@ -3,7 +3,7 @@ import { classes } from "@/lib/css";
 /*
  * --wide is the width of the window with a desktop page, and the screen keeps that page's height whatever is on it.
  * On a computer the window takes the screen's shape (--shape, width over height): a phone screen makes it a phone of
- * the same height, with no traffic lights and no sample badge. On a narrow page such a phone would be too small to
+ * the same height, with no traffic lights and no badge. On a narrow page such a phone would be too small to
  * read, so the window keeps its shape and shows the part of the phone screen that matters, across its whole width
  * (--crop). The tour sets --chrome, the title bar's height, and on a computer --win, the window's width.
  */
@@ -23,7 +23,7 @@ export const styles = {
     "group-data-[device=phone]/window:hidden max-phone:hidden",
   ),
   page: "min-w-0 flex-1 truncate text-muted group-data-[device=phone]/window:text-center",
-  sample: "flex-none rounded-[5px] border border-[#333] px-1.75 py-1 text-[12px] text-muted group-data-[device=phone]/window:hidden",
+  badge: "flex-none rounded-[5px] border border-[#333] px-1.75 py-1 text-[12px] text-muted group-data-[device=phone]/window:hidden",
   screen: "relative h-[calc(var(--wide)_/_1.6)] touch-pan-y overflow-hidden bg-[#f6f6f7]",
   /* The screens lie on top of each other and fade in turn; the one shown moves in slowly on its important part. */
   shot: classes(

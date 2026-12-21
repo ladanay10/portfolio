@@ -13,6 +13,8 @@ type Props = {
   /** The tour's name for screen readers, and the colour of its route. */
   label: string;
   accent: string;
+  /** What the window's badge says about the screens. */
+  badge: string;
 };
 
 /*
@@ -21,7 +23,7 @@ type Props = {
  * and it rides above the dot, tied to the route by a short line. Desktop pages are too detailed to read whole in a
  * window this size, so each one is shown whole for a moment, then the window moves in on the part that matters.
  */
-export function ScreenTour({ stops, label, accent }: Props) {
+export function ScreenTour({ stops, label, accent, badge }: Props) {
   const { fit, near, sceneRef, viewRef, winRef, screenRef, controlsRef, mapRef, player, geometry, screenHeight, passed, zoom, swipe, toggle } =
     useScreenTour(stops);
   const now = stops[player.current];
@@ -42,6 +44,7 @@ export function ScreenTour({ stops, label, accent }: Props) {
           ref={winRef}
           screenRef={screenRef}
           stops={stops}
+          badge={badge}
           current={player.current}
           close={zoom.close}
           fit={fit}

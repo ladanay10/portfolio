@@ -17,13 +17,13 @@ DriveMate is a trip log for Tesla drivers. Five screens from the app play one af
 
 The AI search visibility platform and the AI recruitment platform are SaaS products. Each one gets a tour through its real interface, filled with made-up data.
 
-The language-learning platform and the HubSpot browser extension come with small demos you can use right on the page. In one you build a sentence from word tiles. In the other you change a deal's stage, and the old product's table catches up.
+The last tour is a marketing site for a health-records app that I rebuilt in Astro, with a blog on Sanity and deploys to Cloudflare. The client's name is taken out of the screens.
 
 Below the projects are my skills, experience and contacts.
 
 ## How it's built
 
-- One player runs all three tours on `requestAnimationFrame`. A tour starts when it scrolls into view and pauses when it leaves. Space pauses it, Tab and Enter pick a stop, and on a phone you swipe. With reduced motion turned on, nothing plays by itself.
+- One player runs all four tours on `requestAnimationFrame`. A tour starts when it scrolls into view and pauses when it leaves. Space pauses it, Tab and Enter pick a stop, and on a phone you swipe. With reduced motion turned on, nothing plays by itself.
 - All text, projects and links live in `content/`. Components only render them.
 - Styles are Tailwind CSS 4. Colours, the type scale, spacing and animations are tokens in `@theme` in `app/globals.css`. Each component keeps its classes in a `styles.ts` beside it and uses `cva` for variants.
 - Each component has its own folder. Shared logic sits in `hooks/`, small pure functions in `lib/`.

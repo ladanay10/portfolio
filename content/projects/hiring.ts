@@ -5,6 +5,7 @@ export const hiring = {
   label: "Hiring screens",
   /* The product's own colour on dark backgrounds. */
   accent: "#c9a9f0",
+  badge: "Sample data",
   summary:
     "Hiring software where one AI agent works for the employer and another for the candidate, and every claim about a person quotes its source.",
   did: [

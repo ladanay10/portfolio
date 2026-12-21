@@ -8,8 +8,8 @@ export function TourCase({ project }: { project: PlatformProject }) {
   return (
     <article>
       <CaseIntro project={project} long />
-      <ScreenTour stops={project.stops} label={project.label} accent={project.accent} />
-      <WorkDone items={project.did} layout="columns" />
+      <ScreenTour stops={project.stops} label={project.label} accent={project.accent} badge={project.badge} />
+      <WorkDone items={project.did} />
     </article>
   );
 }

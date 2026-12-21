@@ -1,1 +1,0 @@
-export { DealCard } from "./DealCard";

@@ -1,1 +1,0 @@
-export { SyncWire } from "./SyncWire";
