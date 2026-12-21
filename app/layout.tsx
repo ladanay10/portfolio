@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import localFont from "next/font/local";
 import { person, siteUrl } from "@/content/person";
 import "./globals.css";
@@ -12,6 +13,9 @@ const fixel = localFont({
 });
 
 const title = `${person.name}, full-stack developer`;
+
+/** Web Analytics only exists on Vercel: elsewhere its script is missing and the request fails. */
+const onVercel = process.env.VERCEL === "1";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -30,7 +34,10 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={fixel.variable}>
-      <body>{children}</body>
+      <body>
+        {children}
+        {onVercel && <Analytics />}
+      </body>
     </html>
   );
 }
