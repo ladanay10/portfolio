@@ -1,7 +1,10 @@
 import type { PlatformProject } from "@/types/project";
 
 export const visibility = {
+  id: "ai-search-visibility",
   name: "AI search visibility platform",
+  kind: "SaaS, front and back end",
+  cover: { src: "/visibility/tracking.webp", shape: "window" },
   label: "Platform screens",
   accent: "#ff6c1a",
   badge: "Sample data",

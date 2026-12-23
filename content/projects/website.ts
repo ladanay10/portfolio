@@ -1,7 +1,10 @@
 import type { PlatformProject } from "@/types/project";
 
 export const website = {
+  id: "health-records-website",
   name: "Website for a health-records app",
+  kind: "Marketing site and blog",
+  cover: { src: "/website/site.webp", shape: "window" },
   label: "Website screens",
   accent: "#13c9a0",
   badge: "Name hidden",

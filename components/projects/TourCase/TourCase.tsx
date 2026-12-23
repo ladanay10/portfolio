@@ -6,7 +6,7 @@ import type { PlatformProject } from "@/types/project";
 /** A web platform told on the route with its own pages, then what I did on it, in one row. */
 export function TourCase({ project }: { project: PlatformProject }) {
   return (
-    <article>
+    <article id={project.id}>
       <CaseIntro project={project} long />
       <ScreenTour stops={project.stops} label={project.label} accent={project.accent} badge={project.badge} />
       <WorkDone items={project.did} />

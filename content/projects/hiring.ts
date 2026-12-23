@@ -1,7 +1,10 @@
 import type { PlatformProject } from "@/types/project";
 
 export const hiring = {
+  id: "ai-recruitment",
   name: "AI recruitment platform",
+  kind: "Web app and PWA, front and back end",
+  cover: { src: "/hiring/shortlist.webp", shape: "window" },
   label: "Hiring screens",
   /* The product's own colour on dark backgrounds. */
   accent: "#c9a9f0",

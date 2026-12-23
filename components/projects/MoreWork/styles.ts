@@ -1,8 +1,16 @@
+import { classes } from "@/lib/css";
+
+/* The rows keep the columns of Experience below, so the two lists line up. */
 export const styles = {
   heading: "pt-35 text-title font-stretch-semi-condensed max-tablet:pt-26",
-  list: "grid grid-cols-2 gap-x-16 pt-6 max-phone:grid-cols-1",
-  project: "border-t border-line pt-7 pb-8",
-  name: "text-[24px] leading-[1.25] tracking-[-0.015em]",
-  text: "max-w-[52ch] pt-2",
-  tech: "pt-3.5",
+  list: "mt-10",
+  row: classes(
+    "grid grid-cols-[1fr_1.8fr_1.2fr] items-baseline gap-x-8 gap-y-4 border-t border-line pt-5 pb-6 last:border-b",
+    "max-tablet:grid-cols-[1fr_2.2fr] max-phone:grid-cols-[1fr] max-phone:gap-y-2.5",
+  ),
+  period: "text-muted",
+  name: "text-lead text-balance text-white",
+  text: "max-w-[60ch] pt-2 text-pretty",
+  side: "max-tablet:col-start-2 max-phone:col-start-1 max-phone:pt-1",
+  links: "flex flex-wrap gap-x-6 gap-y-2 pt-4",
 } as const;

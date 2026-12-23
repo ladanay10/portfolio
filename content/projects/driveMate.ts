@@ -1,11 +1,21 @@
 import type { AppProject } from "@/types/project";
 
 export const driveMate = {
+  id: "drivemate",
   name: "DriveMate",
+  kind: "Mobile app, API and admin dashboard",
+  cover: { src: "/drivemate/home.webp", shape: "phone" },
   label: "App screens",
   accent: "#4662d5",
   summary:
     "Trip tracking for Tesla drivers. I worked on the React Native app, the NestJS backend, the admin dashboard and the marketing site.",
+  did: [
+    "Trip tracking in React Native, from the live map to the saved route",
+    "Trip log with filters by car, category and date, exported to PDF, CSV or XML",
+    "Tesla sign-in with OAuth2 and PKCE inside the app, and silent token refresh",
+    "Pro subscription with native iOS and Android purchases, receipts checked on the server",
+    "Real-time support chat over WebSocket, with threads, unread counts, images and files",
+  ],
   tech: ["React Native", "NestJS", "Azure SQL", "Tesla Fleet API", "react-native-maps", "WebSocket", "In-app purchases"],
   /**
    * The app's screens as stops on a route. With two screens, the second one opens
@@ -49,14 +59,5 @@ export const driveMate = {
       text: "The app draws the route, the driver marks it personal or business, and it goes into the trip log.",
       screens: [{ src: "/drivemate/route.webp", alt: "Route between two addresses with a personal or business switch and a Register trip button" }],
     },
-  ],
-  features: [
-    { name: "Trip log and export", text: "Filters by car, category and date. The filtered list exports to PDF, CSV or XML." },
-    { name: "Tesla connection", text: "OAuth2 with PKCE inside the app, readable permissions, silent token refresh." },
-    {
-      name: "Pro subscription",
-      text: "Native iOS and Android purchases. The backend validates receipts and follows renewals through webhooks and daily checks.",
-    },
-    { name: "Support chat", text: "Real-time messages over WebSocket, with threads, unread counts, images and files." },
   ],
 } as const satisfies AppProject;
